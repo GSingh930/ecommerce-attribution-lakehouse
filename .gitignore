@@ -1,0 +1,22 @@
+# data artifacts (regenerate with generate_data.py)
+data/
+*.parquet
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+_SUCCESS
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
